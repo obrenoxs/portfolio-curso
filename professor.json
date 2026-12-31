@@ -1,0 +1,92 @@
+{
+  "nome": "Rodrigo Macedo",
+  "titulo_profissional": "Instrutor GenAI | Especialista LLM | Developer",
+  "perfil_udemy": "https://www.udemy.com/user/rodrigomacedo5/",
+  "foto_url": "https://img-c.udemycdn.com/user/200_H/11488238_7b17_6.jpg",
+  "foto_arquivo": "imagens/professor/foto.jpg",
+  "capa_url": "https://img-c.udemycdn.com/cover_photo/1440x487/8282790_9cad_2.jpg",
+  "capa_arquivo": "imagens/professor/capa.jpg",
+  "descricao": "Desenvolvedor e instrutor de IA generativa. Ensina desenvolvedores, profissionais de tecnologia e equipes de negócio a aplicar ferramentas de IA em projetos reais, com foco em prática.",
+  "areas_de_ensino": [
+    {
+      "area": "Ecossistema Claude e agentes de código",
+      "topicos": [
+        "Claude Code",
+        "Cowork",
+        "Cursor",
+        "Spec Driven Development"
+      ]
+    },
+    {
+      "area": "Engenharia de IA generativa",
+      "topicos": [
+        "Python",
+        "OpenAI",
+        "Gemini",
+        "Hugging Face",
+        "LangChain",
+        "LangGraph",
+        "MCP"
+      ]
+    },
+    {
+      "area": "Agentes de IA e automação",
+      "topicos": [
+        "CrewAI",
+        "LangGraph",
+        "LangChain",
+        "n8n"
+      ]
+    },
+    {
+      "area": "LLMs locais e privacidade",
+      "topicos": [
+        "Ollama",
+        "LM Studio",
+        "Hugging Face",
+        "RAG",
+        "Embeddings",
+        "Modelos multimodais"
+      ]
+    },
+    {
+      "area": "Análise de dados com Python",
+      "topicos": [
+        "NumPy",
+        "Pandas",
+        "Streamlit",
+        "Bancos de dados"
+      ]
+    },
+    {
+      "area": "No code / full stack",
+      "topicos": [
+        "Lovable",
+        "Supabase",
+        "n8n"
+      ]
+    }
+  ],
+  "habilidades_em_destaque": [
+    "Claude",
+    "Claude Code",
+    "Artificial Intelligence",
+    "Agents AI",
+    "LLM",
+    "Python"
+  ],
+  "estatisticas": {
+    "alunos": 82101,
+    "avaliacoes": 14869,
+    "nota": 4.6,
+    "cursos": 56
+  },
+  "links": {
+    "instagram": "https://www.instagram.com/rodrigocbmacedo",
+    "linkedin": "https://linkedin.com/in/rodrigomacedodev",
+    "youtube": "https://www.youtube.com/@rodrigomacedo9555",
+    "site_pessoal": "https://rcbmdev.github.io/Cursos_portfolio/",
+    "video_de_apresentacao": "https://www.youtube.com/watch?v=IkzgiprgKxk"
+  },
+  "coletado_em": "2026-12-31"
+}

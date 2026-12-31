@@ -1,0 +1,5 @@
+# Registros temporários do navegador de testes
+.playwright-mcp/
+
+__pycache__/
+.claude/settings.local.json
