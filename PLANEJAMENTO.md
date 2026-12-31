@@ -81,8 +81,8 @@ Nota, número de alunos e depoimentos só entram se forem reais.
 **Pronto quando:** o validador não apontar erros e a página puder ser usada só com o teclado.
 
 ### Fase 5 — Publicação (opcional)
-- [ ] Criar o repositório Git
-- [ ] Publicar no GitHub Pages
+- [x] Criar o repositório Git
+- [x] Publicar no GitHub Pages: https://obrenoxs.github.io/portfolio-curso/
 
 **Pronto quando:** a página abrir pelo endereço público.
 
@@ -90,7 +90,6 @@ Nota, número de alunos e depoimentos só entram se forem reais.
 
 - Página única ou várias?
 - Quantos cursos em destaque?
-- O portfólio será publicado?
 
 ## 6. Como trabalhar
 
